@@ -1,2 +1,2 @@
-const SUPABASE_URL = "COLOQUE-SUA-URL-AQUI";
-const SUPABASE_KEY = "COLOQUE-SUA-CHAVE-AQUI";
+const SUPABASE_URL = "https://seu-projeto.supabase.co";
+const SUPABASE_KEY = "sua-chave-aqui";
