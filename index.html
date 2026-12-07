@@ -260,3 +260,101 @@ carregarProdutos();
 </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelo Saborizado Rex</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #87CEEB, #00BFFF);
+            min-height: 100vh;
+            text-align: center;
+            color: #fff;
+        }
+        header { padding: 40px 20px; }
+        h1 { font-size: 2em; margin-bottom: 10px; }
+        .emoji { font-size: 1.5em; }
+        .produtos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .produto {
+            background: #fff;
+            color: #333;
+            padding: 25px;
+            border-radius: 15px;
+            width: 280px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .produto h3 { color: #00BFFF; margin-bottom: 10px; }
+        .preco { font-size: 1.4em; font-weight: bold; color: #228B22; margin-top: 10px; }
+        .botao-whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            margin: 30px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .botao-whatsapp:hover { background: #128C7E; }
+        footer {
+            background: rgba(0,0,0,0.2);
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span class="emoji">🧊</span>
+        <h1>Gelo Saborizado Rex</h1>
+        <p>Refresque seu dia com os melhores sabores!</p>
+    </header>
+
+    <h2>Nossos Sabores 🍓🍋🍇</h2>
+    <div class="produtos">
+        <div class="produto">
+            <h3>🍓 Frutas Vermelhas</h3>
+            <p>Delicioso e refrescante</p>
+            <p class="preco">R$ 5,00</p>
+        </div>
+        <div class="produto">
+            <h3>🍋 Limão</h3>
+            <p>O mais pedido!</p>
+            <p class="preco">R$ 4,00</p>
+        </div>
+        <div class="produto">
+            <h3>🥤 Refrigerante</h3>
+            <p>Coca, Guaraná e mais</p>
+            <p class="preco">R$ 6,00</p>
+        </div>
+        <div class="produto">
+            <h3>🥭 Maracujá</h3>
+            <p>Sabor intenso</p>
+            <p class="preco">R$ 5,00</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5527999999999?text=Olá! Quero fazer um pedido de Gelo Saborizado Rex! 🧊" 
+       target="_blank" class="botao-whatsapp">
+        📲 Pedir pelo WhatsApp
+    </a>
+
+    <footer>
+        <p>📍 Atendemos em Vitória - ES</p>
+        <p>📱 Pedidos: (27) 99999-9999</p>
+        <p>&copy; 2026 Gelo Saborizado Rex — Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
